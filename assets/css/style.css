@@ -1,0 +1,78 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+.container {
+  display: flex; 
+  flex-direction: column; /* stack elements vertically */
+  align-items: center;
+  justify-content: center; /* center elements vertically */
+  height: 100vh;
+  background-color: #f0f0f0;
+}
+
+#display {
+  font-family: "Courier New", Courier, monospace; /* monospaced font for better readability */
+  font-size: 100px;
+  color: black;
+}
+
+.buttons {
+  display: flex;
+  flex-direction: row; /* arrange buttons in a row */
+  align-items: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+button {
+  width: 100px;
+  height: 100px;
+  padding: 20px;
+  font-size: 20px;
+  border: none;
+  border-radius: 50%;
+  background-color: #007bff;
+  color: white;
+  transition: background-color 0.3s ease; /* smooth transition for hover effect */
+}
+
+button:hover {
+  background-color: #0056b3; /* darker blue on hover */
+}
+
+#lapsList { /* styling for the laps list */
+  margin-top: 20px;
+  width: 200px;
+  max-height: 200px;
+  border-radius: 5px;
+  padding: 10px;
+}
+
+
+/* Responsive design for smaller screens */
+@media (max-width: 600px) {
+  #display {
+    font-size: 60px; /* scale down display for small screens */
+  }
+
+  .buttons {
+    align-items: center;
+    gap: 15px;
+  }
+
+  button {
+    width: 80px;
+    height: 80px;
+    font-size: 16px;
+  }
+
+  #lapsList {
+    max-height: 150px;
+    font-size: 14px;
+    align-items: center;
+  }
+}
